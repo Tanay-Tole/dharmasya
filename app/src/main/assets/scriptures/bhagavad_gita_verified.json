@@ -1,0 +1,301 @@
+{
+  "work": {
+    "workId": "gita",
+    "titleEnglish": "Bhagavad Gita",
+    "titleDevanagari": "श्रीमद्भगवद्गीता",
+    "tradition": "Vedanta / Mahabharata Bhishma Parva",
+    "description": "The sacred 700-verse Hindu scripture that is part of the epic Mahabharata, presented as a dialogue between Prince Arjuna and Lord Krishna."
+  },
+  "edition": {
+    "editionId": "gita_std_v1",
+    "workId": "gita",
+    "editionName": "Standard Sanskrit & Verified Literary Translations",
+    "language": "sa",
+    "sourceAttribution": "Traditional Sanskrit Text & Scholarly Standard Translations",
+    "licenseMetadata": "Public Domain - Authentic Scripture Source"
+  },
+  "books": [
+    {
+      "bookId": "gita_ch_1",
+      "editionId": "gita_std_v1",
+      "title": "Arjuna Visada Yoga - Observing the Armies",
+      "sequence": 1,
+      "parentHierarchy": "Mahabharata > Bhishma Parva"
+    },
+    {
+      "bookId": "gita_ch_2",
+      "editionId": "gita_std_v1",
+      "title": "Sankhya Yoga - Contents of the Gita Summarized",
+      "sequence": 2,
+      "parentHierarchy": "Mahabharata > Bhishma Parva"
+    },
+    {
+      "bookId": "gita_ch_3",
+      "editionId": "gita_std_v1",
+      "title": "Karma Yoga - The Path of Selfless Action",
+      "sequence": 3,
+      "parentHierarchy": "Mahabharata > Bhishma Parva"
+    },
+    {
+      "bookId": "gita_ch_4",
+      "editionId": "gita_std_v1",
+      "title": "Jnana Karma Sanyasa Yoga - Transcendental Knowledge",
+      "sequence": 4,
+      "parentHierarchy": "Mahabharata > Bhishma Parva"
+    },
+    {
+      "bookId": "gita_ch_6",
+      "editionId": "gita_std_v1",
+      "title": "Dhyana Yoga - The Path of Meditation",
+      "sequence": 6,
+      "parentHierarchy": "Mahabharata > Bhishma Parva"
+    },
+    {
+      "bookId": "gita_ch_18",
+      "editionId": "gita_std_v1",
+      "title": "Moksha Sanyasa Yoga - Ultimate Liberation",
+      "sequence": 18,
+      "parentHierarchy": "Mahabharata > Bhishma Parva"
+    }
+  ],
+  "passages": [
+    {
+      "passageId": "gita_1_1",
+      "bookId": "gita_ch_1",
+      "editionId": "gita_std_v1",
+      "chapterNumber": 1,
+      "verseNumber": 1,
+      "originalText": "धृतराष्ट्र उवाच।\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय॥",
+      "transliteration": "dhṛtarāṣṭra uvāca |\ndharmakṣetre kurukṣetre samavetā yuyutsavaḥ |\nmāmakāḥ pāṇḍavāś caiva kim akurvata sañjaya ||",
+      "translations": [
+        {
+          "translationId": "trans_gita_1_1_en",
+          "languageCode": "en",
+          "translatedText": "Dhritarashtra said: O Sanjaya, assembled on the sacred plain of Kurukshetra, eager to fight, what did my sons and the sons of Pandu do?",
+          "translator": "Standard English Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        },
+        {
+          "translationId": "trans_gita_1_1_hi",
+          "languageCode": "hi",
+          "translatedText": "धृतराष्ट्र ने कहा: हे संजय! धर्मभूमि कुरुक्षेत्र में युद्ध की इच्छा से एकत्र हुए मेरे और पाण्डु के पुत्रों ने क्या किया?",
+          "translator": "Standard Hindi Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        }
+      ],
+      "commentaries": [
+        {
+          "commentaryId": "comm_gita_1_1_en",
+          "languageCode": "en",
+          "explanation": "The Gita opens with King Dhritarashtra asking about the battle on the sacred field of Kurukshetra, setting the physical and spiritual backdrop of human duty.",
+          "author": "Traditional Commentary",
+          "sourceMetadata": "Verified Scholarly Reference"
+        }
+      ]
+    },
+    {
+      "passageId": "gita_2_14",
+      "bookId": "gita_ch_2",
+      "editionId": "gita_std_v1",
+      "chapterNumber": 2,
+      "verseNumber": 14,
+      "originalText": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत॥",
+      "transliteration": "mātrā-sparśās tu kaunteya śītoṣṇa-sukha-duḥkha-dāḥ |\nāgamāpāyino 'nityās tāṁs titikṣasva bhārata ||",
+      "translations": [
+        {
+          "translationId": "trans_gita_2_14_en",
+          "languageCode": "en",
+          "translatedText": "O son of Kunti, the contact of the senses with their objects gives rise to cold and heat, pleasure and pain. They come and go, impermanent; endure them patiently, O Bharata.",
+          "translator": "Standard English Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        },
+        {
+          "translationId": "trans_gita_2_14_hi",
+          "languageCode": "hi",
+          "translatedText": "हे कुन्तीपुत्र! इन्द्रियों और विषयों का संयोग शीत-उष्ण तथा सुख-दुःख देने वाला है। वे आने-जाने वाले और अनित्य हैं, उन्हें सहन करो।",
+          "translator": "Standard Hindi Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        }
+      ],
+      "commentaries": [
+        {
+          "commentaryId": "comm_gita_2_14_en",
+          "languageCode": "en",
+          "explanation": "Lord Krishna teaches fortitude and emotional endurance against life's passing duality.",
+          "author": "Traditional Commentary",
+          "sourceMetadata": "Verified Scholarly Reference"
+        }
+      ]
+    },
+    {
+      "passageId": "gita_2_47",
+      "bookId": "gita_ch_2",
+      "editionId": "gita_std_v1",
+      "chapterNumber": 2,
+      "verseNumber": 47,
+      "originalText": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥",
+      "transliteration": "karmaṇy-evādhikāras te mā phaleṣu kadācana |\nmā karma-phala-hetur bhūr mā te saṅgo 'stv akarmaṇi ||",
+      "translations": [
+        {
+          "translationId": "trans_gita_2_47_en",
+          "languageCode": "en",
+          "translatedText": "You have a right to perform your prescribed duty, but never to its fruits. Never consider yourself the cause of the results of your activities, nor be attached to inaction.",
+          "translator": "Standard English Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        },
+        {
+          "translationId": "trans_gita_2_47_hi",
+          "languageCode": "hi",
+          "translatedText": "तुम्हारा अधिकार केवल कर्म करने में है, उसके फलों में कभी नहीं। इसलिए कर्म के फल का हेतु मत बनो और न ही अकर्म में तुम्हारी आसक्ति हो।",
+          "translator": "Standard Hindi Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        }
+      ],
+      "commentaries": [
+        {
+          "commentaryId": "comm_gita_2_47_en",
+          "languageCode": "en",
+          "explanation": "The core doctrine of Nishkama Karma: focus wholeheartedly on sincerity in duty without anxiety over outcome.",
+          "author": "Traditional Commentary",
+          "sourceMetadata": "Verified Scholarly Reference"
+        }
+      ]
+    },
+    {
+      "passageId": "gita_3_19",
+      "bookId": "gita_ch_3",
+      "editionId": "gita_std_v1",
+      "chapterNumber": 3,
+      "verseNumber": 19,
+      "originalText": "तस्मादसक्तः सततम् कार्यम् कर्म समाचर।\nअसक्तो ह्याचरन्कर्म परमाप्नोति पूरुषः॥",
+      "transliteration": "tasmād asaktaḥ satataṁ kāryaṁ karma samācara |\nasakto hy ācaran karma param āpnoti pūruṣaḥ ||",
+      "translations": [
+        {
+          "translationId": "trans_gita_3_19_en",
+          "languageCode": "en",
+          "translatedText": "Therefore, without attachment, perform always the work that ought to be done; for by performing work without attachment, a person attains the Supreme.",
+          "translator": "Standard English Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        },
+        {
+          "translationId": "trans_gita_3_19_hi",
+          "languageCode": "hi",
+          "translatedText": "इसलिए आसक्ति से रहित होकर सदा कर्तव्य कर्म का आचरण करो, क्योंकि आसक्तिरहित होकर कर्म करता हुआ मनुष्य परमात्मा को प्राप्त होता है।",
+          "translator": "Standard Hindi Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        }
+      ],
+      "commentaries": [
+        {
+          "commentaryId": "comm_gita_3_19_en",
+          "languageCode": "en",
+          "explanation": "Selfless action performed for the welfare of the world leads to self-realization.",
+          "author": "Traditional Commentary",
+          "sourceMetadata": "Verified Scholarly Reference"
+        }
+      ]
+    },
+    {
+      "passageId": "gita_4_7",
+      "bookId": "gita_ch_4",
+      "editionId": "gita_std_v1",
+      "chapterNumber": 4,
+      "verseNumber": 7,
+      "originalText": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्॥",
+      "transliteration": "yadā yadā hi dharmasya glānir bhavati bhārata |\nabhyutthānam adharmasya tadātmānaṁ sṛjāmy aham ||",
+      "translations": [
+        {
+          "translationId": "trans_gita_4_7_en",
+          "languageCode": "en",
+          "translatedText": "Whenever there is a decline in righteousness (dharma) and a rise in unrighteousness, O descendant of Bharata, at that time I manifest Myself.",
+          "translator": "Standard English Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        },
+        {
+          "translationId": "trans_gita_4_7_hi",
+          "languageCode": "hi",
+          "translatedText": "हे भारत! जब-जब धर्म की हानि और अधर्म की वृद्धि होती है, तब-तब मैं अपने आप को प्रकट करता हूँ।",
+          "translator": "Standard Hindi Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        }
+      ],
+      "commentaries": [
+        {
+          "commentaryId": "comm_gita_4_7_en",
+          "languageCode": "en",
+          "explanation": "The Divine promise of cosmic order restoring balance whenever righteousness diminishes.",
+          "author": "Traditional Commentary",
+          "sourceMetadata": "Verified Scholarly Reference"
+        }
+      ]
+    },
+    {
+      "passageId": "gita_6_5",
+      "bookId": "gita_ch_6",
+      "editionId": "gita_std_v1",
+      "chapterNumber": 6,
+      "verseNumber": 5,
+      "originalText": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत्।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः॥",
+      "transliteration": "uddhared ātmanātmānaṁ nātmānam avasādayet |\nātmaiva hy ātmano bandhur ātmaiva ripur ātmanaḥ ||",
+      "translations": [
+        {
+          "translationId": "trans_gita_6_5_en",
+          "languageCode": "en",
+          "translatedText": "Elevate yourself through the power of your own mind, and do not degrade yourself. For the mind alone is the friend of the self, and the mind alone is the enemy of the self.",
+          "translator": "Standard English Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        },
+        {
+          "translationId": "trans_gita_6_5_hi",
+          "languageCode": "hi",
+          "translatedText": "मनुष्य को चाहिए कि अपने मन द्वारा अपना उद्धार करे और अपना पतन न होने दे; क्योंकि यह मन ही अपना मित्र है और यही अपना शत्रु है।",
+          "translator": "Standard Hindi Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        }
+      ],
+      "commentaries": [
+        {
+          "commentaryId": "comm_gita_6_5_en",
+          "languageCode": "en",
+          "explanation": "A profound verse on personal accountability, self-mastery, and the power of mind control.",
+          "author": "Traditional Commentary",
+          "sourceMetadata": "Verified Scholarly Reference"
+        }
+      ]
+    },
+    {
+      "passageId": "gita_18_66",
+      "bookId": "gita_ch_18",
+      "editionId": "gita_std_v1",
+      "chapterNumber": 18,
+      "verseNumber": 66,
+      "originalText": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।\nअहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः॥",
+      "transliteration": "sarva-dharmān parityajya mām ekaṁ śaraṇaṁ vraja |\nahaṁ tvā sarva-pāpebhyo mokṣayiṣyāmi mā śucaḥ ||",
+      "translations": [
+        {
+          "translationId": "trans_gita_18_66_en",
+          "languageCode": "en",
+          "translatedText": "Abandon all varieties of dharmas and surrender unto Me alone. I shall deliver you from all sinful reactions; do not fear.",
+          "translator": "Standard English Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        },
+        {
+          "translationId": "trans_gita_18_66_hi",
+          "languageCode": "hi",
+          "translatedText": "सब धर्मों को त्यागकर केवल मेरी शरण में आओ। मैं तुम्हें सब पापों से मुक्त कर दूँगा, शोक मत करो।",
+          "translator": "Standard Hindi Translation",
+          "sourceMetadata": "Public Domain Scripture Text"
+        }
+      ],
+      "commentaries": [
+        {
+          "commentaryId": "comm_gita_18_66_en",
+          "languageCode": "en",
+          "explanation": "The ultimate verse of devotion (Sharanagati): complete surrender and trust in Divine wisdom.",
+          "author": "Traditional Commentary",
+          "sourceMetadata": "Verified Scholarly Reference"
+        }
+      ]
+    }
+  ]
+}

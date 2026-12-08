@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "322978888139",
+    "project_id": "com-yadha-dharmasya-1cf33",
+    "storage_bucket": "com-yadha-dharmasya-1cf33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322978888139:android:3dcd81ec22613660ec5e4e",
+        "android_client_info": {
+          "package_name": "com.yadha.dharmasya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZ3Jpw7pEyUQ7P9tPwLQxSltkiLqwIK28"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
